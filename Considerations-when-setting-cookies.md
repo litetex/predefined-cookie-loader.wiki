@@ -1,6 +1,6 @@
 #### ``domain``
 The specified ``domain`` may not be the actually set. <br/> 
-It may contain a leading dot even if not explicitly set: ``abc.de`` → ``.abc.de``
+It may contain a leading dot even: ``abc.de`` → ``.abc.de``
 
 Example:
 
